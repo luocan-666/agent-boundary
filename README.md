@@ -158,6 +158,7 @@ python "$env:USERPROFILE\.workbuddy\skills\agent-boundary\scripts\audit_workspac
 agent-boundary/
 ├── SKILL.md                        # 给 agent 读的说明书（你通常不用看）
 ├── README.md                       # 就是本文件
+├── icon.png                        # 市场图标（512×512）
 ├── scripts/
 │   └── audit_workspace.py          # 体检引擎，纯标准库 ← 只有这个会被执行
 ├── references/
