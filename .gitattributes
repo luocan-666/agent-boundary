@@ -1,0 +1,6 @@
+# 跨平台统一行尾：仓库里一律 LF，检出时也让 git 交给各平台工具处理
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.zip binary
