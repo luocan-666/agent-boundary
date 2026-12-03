@@ -176,10 +176,11 @@ agent-boundary/
 
 **关于「不写文件」的准确范围**：`scripts/audit_workspace.py` 只读，不写任何东西。`dev/` 下两个脚本会写——但只写系统临时目录和你用 `--dir` 明确指定的目录，不会碰你的项目。不放心就把 `dev/` 删掉，功能一点不受影响。
 
-想自己验一遍分数算得对不对：
+想自己验一遍分数算得对不对（需要有仓库副本，市场安装包里不含 `dev/`）：
 
 ```bash
-python dev/check_regression.py        # 33 条，约 30 秒，失败退出码 1
+git clone https://github.com/luocan-666/agent-boundary.git /tmp/ab-check
+python /tmp/ab-check/dev/check_regression.py    # 33 条，约 30 秒，失败退出码 1
 ```
 
 ---
